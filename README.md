@@ -213,9 +213,6 @@ bash experiments/run_endor.sh custom-learning.conf
 
 The count applies to every dataset, k and target in that run; methods use the first N queries
 from the learning pool, which holds at most 80K. Methods that do not learn ignore this count.
-Use a different `RESULTS_DIR` for each count to avoid overwriting results: result filenames do
-not include the learning count. Changing these counts has **not been formally tested for all
-methods and datasets**.
 
 Compile only:
 
