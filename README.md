@@ -16,6 +16,8 @@
 </p>
 
 
+⚠️ ENDOR is currently under active development. Please reach out if you notice any issues or have any questions. ⚠️
+
 <p align="center">
   <img src="docs/assets/endor_overview.png" alt="ENDOR benchmark overview" width="100%">
 </p>
