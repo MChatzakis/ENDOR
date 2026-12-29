@@ -15,8 +15,9 @@
   <a href="#">Paper</a> · <a href="docs/endor_supplementary.pdf">Supplementary Material</a>
 </p>
 
-
-⚠️ ENDOR is currently under active development. Please reach out if you notice any issues ⚠️
+<p align="center">
+  <b>⚠️ ENDOR is under active development. Please reach out if you notice any issues ⚠️</b>
+</p>
 
 <p align="center">
   <img src="docs/assets/endor_overview.png" alt="ENDOR benchmark overview" width="100%">
