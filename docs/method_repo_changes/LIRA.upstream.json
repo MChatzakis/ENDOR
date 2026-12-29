@@ -1,0 +1,18 @@
+{
+  "directory": "src/methods/LIRA",
+  "repository": "https://github.com/SimoneZeng/LIRA-ANN-search",
+  "branch": "main",
+  "commit": "7beeee52d5b9a880f443876e24563713146ef581",
+  "git_metadata_removed": true,
+  "ported": {
+    "endor_lira_train.hpp": [
+      "LIRA_largescale.py",
+      "model_probing.py",
+      "utils.py"
+    ],
+    "src/lira.h": [
+      "LIRA_largescale.py"
+    ]
+  },
+  "last_vendored_in": "cfe9b25d: LIRA_largescale.py, LIRA_smallscale.py, requirements.txt and figs/; 34166b39: model_probing.py and utils.py"
+}

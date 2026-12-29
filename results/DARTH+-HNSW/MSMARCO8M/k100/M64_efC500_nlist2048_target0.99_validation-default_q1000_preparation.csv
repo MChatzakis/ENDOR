@@ -1,0 +1,6 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",100,0.99,4802.886882,1,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",75827.12109
+"index_load_validate",100,0.99,86.99457729,0,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",38999.07812
+"learning_trace.csv",100,0.99,22.55950666,0,1,"/path/to/endor/work/MSMARCO8M/run-5b8tee/DARTH+-HNSW/k100/shared-5089252318284193437/learning_trace.csv",40387.92969
+"regression_model.txt",100,0.99,30.02568359,0,1,"/path/to/endor/work/MSMARCO8M/run-5b8tee/DARTH+-HNSW/k100/shared-11740844316007547074/regression_model.txt",40960.12109
+"prediction_intervals.csv",100,0.99,0.717718514,0,1,"/path/to/endor/work/MSMARCO8M/run-5b8tee/DARTH+-HNSW/k100/shared-5642642904395233173/prediction_intervals.csv",40221.28125

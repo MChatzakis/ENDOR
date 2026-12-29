@@ -1,0 +1,6 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"partition_inputs",100,0.8,6.99992701,1,1,"/path/to/endor/work/GLOVE1M/run-68S7Yk/LIRA/common/shared-5748531606137188690/partition_inputs",1275.003906
+"model",100,0.8,164.9435439,0,1,"/path/to/endor/work/GLOVE1M/run-68S7Yk/LIRA/k100/training/model",35829.64844
+"index_load_validate",100,0.8,2.120603692,0,1,"/path/to/endor/work/GLOVE1M/run-68S7Yk/LIRA/k100/training/model",1187.542969
+"tuning.csv",100,0.8,342.7419541,0,1,"/path/to/endor/work/GLOVE1M/run-68S7Yk/LIRA/k100/tuning/tuning.csv",1366.46875
+"tuned_targets.csv",100,0.8,0.001605721,0,1,"/path/to/endor/work/GLOVE1M/run-68S7Yk/LIRA/k100/tuning/tuned_targets.csv",1142.367188

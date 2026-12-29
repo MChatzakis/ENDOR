@@ -1,0 +1,8 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.8,8092.016359,1,1,"/path/to/endor/index/hnswlib-hnsw/UCASELAW7M/M64_efC500_l2.index",93080.17969
+"index_load_validate",250,0.8,19.4374283,0,1,"/path/to/endor/index/hnswlib-hnsw/UCASELAW7M/M64_efC500_l2.index",47866.39844
+"coefficients.bin",250,0.8,14.9527507,0,1,"/path/to/endor/work/UCASELAW7M/run-Lpk3Yj/ANNiE/coefficients/shared-8424576702732370975/coefficients.bin",51076.51562
+"labels.bin",250,0.8,26.56750105,0,1,"/path/to/endor/work/UCASELAW7M/run-Lpk3Yj/ANNiE/k250/target0.8/shared-2893082171140843227/labels.bin",50717.58984
+"turning_point.txt",250,0.8,0.735664394,0,1,"/path/to/endor/work/UCASELAW7M/run-Lpk3Yj/ANNiE/k250/target0.8/shared-3024964891296289611/turning_point.txt",50724.60938
+"features.bin",250,0.8,5.681346364,1,1,"/path/to/endor/work/UCASELAW7M/run-Lpk3Yj/ANNiE/k250/features/1-1/shared-15282005335820582001/features.bin",50674.17188
+"simple.txt",250,0.8,157.5454681,0,1,"/path/to/endor/work/UCASELAW7M/run-Lpk3Yj/ANNiE/k250/target0.8/simple.txt",54530.26172

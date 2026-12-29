@@ -1,0 +1,17 @@
+{
+  "directory": "src/methods/ConANN",
+  "repository": "https://github.com/soniahorchidan/conann",
+  "branch": "main",
+  "commit": "aa76fbc2e2aaec822ddca525baf4916da46a653b",
+  "commit_evidence": "Only this commit has the LICENSE file, which is byte-identical to ours; conann/ is unchanged since 4abd808a2b95eb7a86aadf13eade052eb6fdb563.",
+  "paper": "ConANN: Conformal Approximate Nearest Neighbor Search. Horchidan, Zeiher, Bostrom, Carbone. PVLDB 19(1), 2026. doi:10.14778/3772181.3772184",
+  "directories": {
+    "conann": "ConANN, a fork of faiss 1.9.0"
+  },
+  "removed_directories": {
+    "Auncel": "the paper's Auncel baseline; DR-Bench takes Auncel from its own repository (src/methods/Auncel)",
+    "faiss-1.9.0": "the authors' faiss 1.9.0 baseline, not used by the Endor runner; last in 5ac35656",
+    "experiments": "the authors' experiment controller for those baselines; last in 5ac35656"
+  },
+  "git_metadata_removed": true
+}

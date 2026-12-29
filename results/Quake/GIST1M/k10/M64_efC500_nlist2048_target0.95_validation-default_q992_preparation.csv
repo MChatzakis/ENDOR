@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.95,150.4668618,1,1,"/path/to/endor/index/faiss-ivf/GIST1M/nlist2048_l2.index",9404.449219
+"index_load_validate",10,0.95,3.312298365,0,1,"/path/to/endor/index/faiss-ivf/GIST1M/nlist2048_l2.index",3749.753906
+"partition_conversion",10,0.95,1.524876028,0,1,"/path/to/endor/index/faiss-ivf/GIST1M/nlist2048_l2.index",7525.542969

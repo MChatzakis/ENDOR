@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.24)
+project(endor_conann LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+include(../../endor/endor_build.cmake)
+find_package(OpenMP REQUIRED)
+# ConANN's own Faiss fork, compiled with the runners' flags.
+set(FAISS_ENABLE_PYTHON OFF CACHE BOOL "" FORCE)
+set(FAISS_ENABLE_C_API OFF CACHE BOOL "" FORCE)
+set(FAISS_OPT_LEVEL generic CACHE STRING "" FORCE)
+add_compile_options(-O3 -march=native)
+add_subdirectory(conann)
+endor_executable(endor_conann_runner endor_conann_runner.cpp)
+target_link_libraries(endor_conann_runner PRIVATE faiss OpenMP::OpenMP_CXX)

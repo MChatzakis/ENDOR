@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.7,150.4668618,1,1,"/path/to/endor/index/faiss-ivf/GIST1M/nlist2048_l2.index",9404.449219
+"index_load_validate",250,0.7,2.113071814,0,1,"/path/to/endor/index/faiss-ivf/GIST1M/nlist2048_l2.index",3689.304688
+"recall_effort.txt",250,0.7,196.3826671,0,1,"/path/to/endor/work/GIST1M/run-QKIvfM/REM-IVF/k250/recall_effort.txt",3703.820312

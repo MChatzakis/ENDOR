@@ -1,0 +1,17 @@
+# The C++ style of Endor's code (src/endor/, the endor_* files under src/methods/, scripts/tests/): the
+# editor's built-in "Visual Studio" style, with a column limit no line reaches, so that lines are
+# never broken and a statement is one line. (ColumnLimit 0 would break short lambdas instead.)
+BasedOnStyle: LLVM
+UseTab: Never
+IndentWidth: 4
+TabWidth: 4
+BreakBeforeBraces: Allman
+AllowShortIfStatementsOnASingleLine: Never
+IndentCaseLabels: false
+ColumnLimit: 100000
+AccessModifierOffset: -4
+NamespaceIndentation: All
+FixNamespaceComments: false
+SortIncludes: Never
+BreakTemplateDeclarations: Yes
+LambdaBodyIndentation: OuterScope

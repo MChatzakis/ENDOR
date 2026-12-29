@@ -1,0 +1,8 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.7,22435.07467,1,1,"/path/to/endor/index/faiss-hnsw/T2I100M/M64_efC500_ip.index",204108.0625
+"index_load_validate",10,0.7,76.42073653,0,1,"/path/to/endor/index/faiss-hnsw/T2I100M/M64_efC500_ip.index",126660.3438
+"coefficients.bin",10,0.7,233.6536012,0,1,"/path/to/endor/work/T2I100M/run-fvuG44/ANNiE-faiss/coefficients/shared-16641516056213836408/coefficients.bin",189416.7812
+"labels.bin",10,0.7,8.36529397,0,1,"/path/to/endor/work/T2I100M/run-fvuG44/ANNiE-faiss/k10/target0.7/shared-14860271247052312756/labels.bin",128376.7227
+"turning_point.txt",10,0.7,0.127073399,0,1,"/path/to/endor/work/T2I100M/run-fvuG44/ANNiE-faiss/k10/target0.7/shared-2729797523985836366/turning_point.txt",127467.4336
+"features.bin",10,0.7,0.980779137,0,1,"/path/to/endor/work/T2I100M/run-fvuG44/ANNiE-faiss/k10/features/1-1/shared-16974859693117718529/features.bin",127475.9844
+"simple.txt",10,0.7,20.44706018,0,1,"/path/to/endor/work/T2I100M/run-fvuG44/ANNiE-faiss/k10/target0.7/simple.txt",128093.3477

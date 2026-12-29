@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.9,835.6547815,1,1,"/path/to/endor/index/faiss-hnsw/T2I10M/M64_efC500_ip.index",20611.66797
+"index_load_validate",10,0.9,6.322834742,0,1,"/path/to/endor/index/faiss-hnsw/T2I10M/M64_efC500_ip.index",12674.01562
+"tuning.csv",10,0.9,48.1134773,0,1,"/path/to/endor/work/T2I10M/run-gGi322/PiP-faiss/k10/tuning.csv",13267.9375
+"tuned_targets.csv",10,0.9,0.001783734,0,1,"/path/to/endor/work/T2I10M/run-gGi322/PiP-faiss/k10/tuned_targets.csv",12910.05859

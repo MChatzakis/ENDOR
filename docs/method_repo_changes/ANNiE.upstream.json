@@ -1,0 +1,20 @@
+{
+  "directory": "src/methods/ANNiE",
+  "repository": "https://github.com/CaucherWang/ANNiE",
+  "branch": "main",
+  "commit": "38c361296f63b6aa20125608811814da96b26b8d",
+  "git_metadata_removed": true,
+  "ported": {
+    "src/annie_e2e.h": [
+      "src/collect_qe_label.cpp",
+      "src/generate_gbdt_feat.cpp",
+      "src/define_wk.cpp",
+      "src/search_real_annie.cpp",
+      "calc_cluster_coef.py"
+    ],
+    "endor_annie_train.hpp": [
+      "annie-train.py"
+    ]
+  },
+  "last_vendored_in": "cfe9b25d: upstream's programs in src/*.cpp, its Python scripts (annie-train.py, annie-gbdt.py, annie-gbdt-feat.py, augment_GMM.py, build_workloads.py, calc_cluster_coef.py, utils.py) and src/hnswlib/vamana.h"
+}

@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.24)
+project(endor_pce_ivfpq LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(ENDOR_ADDITIONAL_SOURCE_ROOTS "${CMAKE_CURRENT_SOURCE_DIR}/../../commons/faiss")
+include(../../endor/endor_build.cmake)
+# The shared Faiss build of src/commons/faiss, installed by experiments/build_endor.sh, and
+# libtorch, CPU-only PyTorch's C++ library, which trains PCE-Net (endor_pce_train.hpp).
+find_package(OpenMP REQUIRED)
+find_package(faiss CONFIG REQUIRED)
+find_package(Torch REQUIRED)
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${TORCH_CXX_FLAGS}")
+# libtorch is linked before Faiss, so that it loads first and its matrix products use its own
+# BLAS (MKL), as in PyTorch, not the OpenBLAS that Faiss brings.
+endor_executable(endor_pce_ivfpq_runner endor_pce_ivfpq_runner.cpp)
+target_link_libraries(endor_pce_ivfpq_runner PRIVATE ${TORCH_LIBRARIES} faiss OpenMP::OpenMP_CXX)

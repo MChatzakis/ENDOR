@@ -1,0 +1,6 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"partition_inputs",10,0.85,617.7688368,0,1,"/path/to/endor/work/DEEP100M/run-7jlebU/LIRA/common/shared-671370610923135784/partition_inputs",3124.894531
+"model",10,0.85,2340.870086,0,1,"/path/to/endor/work/DEEP100M/run-7jlebU/LIRA/k10/training/model",49251.09766
+"index_load_validate",10,0.85,124.4024063,0,1,"/path/to/endor/work/DEEP100M/run-7jlebU/LIRA/k10/training/model",46498.9375
+"tuning.csv",10,0.85,1443.786016,0,1,"/path/to/endor/work/DEEP100M/run-7jlebU/LIRA/k10/tuning/tuning.csv",46413.14453
+"tuned_targets.csv",10,0.85,0.001906776,0,1,"/path/to/endor/work/DEEP100M/run-7jlebU/LIRA/k10/tuning/tuned_targets.csv",46351.48828

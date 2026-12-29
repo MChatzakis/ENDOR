@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.9,321.2369766,1,1,"/path/to/endor/index/faiss-ivf/UCASELAW7M/nlist2048_l2.index",107022.8672
+"index_load_validate",10,0.9,25.23466408,0,1,"/path/to/endor/index/faiss-ivf/UCASELAW7M/nlist2048_l2.index",43584.86328
+"partition_conversion",10,0.9,15.1647101,0,1,"/path/to/endor/index/faiss-ivf/UCASELAW7M/nlist2048_l2.index",89078.19141

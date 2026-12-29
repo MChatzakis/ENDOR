@@ -1,0 +1,7 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.85,117.6907535,1,1,"/path/to/endor/index/faiss-ivf/DEEP10M/nlist2048_l2.index",9414.585938
+"index_load_validate",250,0.85,4.688639725,0,1,"/path/to/endor/index/faiss-ivf/DEEP10M/nlist2048_l2.index",3813.925781
+"training.bin",250,0.85,0.540313131,0,1,"/path/to/endor/work/DEEP10M/run-uLK2l2/PCE-IVFPQ/training/training.bin",4010.761719
+"model",250,0.85,285.8977562,0,1,"/path/to/endor/work/DEEP10M/run-uLK2l2/PCE-IVFPQ/training/model",4192.75
+"tuning.csv",250,0.85,57.22761247,0,1,"/path/to/endor/work/DEEP10M/run-uLK2l2/PCE-IVFPQ/k250/tuning/tuning.csv",3857.339844
+"tuned_targets.csv",250,0.85,0.001197292,0,1,"/path/to/endor/work/DEEP10M/run-uLK2l2/PCE-IVFPQ/k250/tuning/tuned_targets.csv",3835.027344

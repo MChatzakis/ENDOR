@@ -1,0 +1,8 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.75,6034.495445,1,1,"/path/to/endor/index/hnswlib-hnsw/DEEP50M/M64_efC500_l2.index",79198.68359
+"index_load_validate",250,0.75,33.43138651,0,1,"/path/to/endor/index/hnswlib-hnsw/DEEP50M/M64_efC500_l2.index",48664.23828
+"coefficients.bin",250,0.75,259.7933209,0,1,"/path/to/endor/work/DEEP50M/run-jK06fX/ANNiE/coefficients/shared-6834107336916949350/coefficients.bin",85197.00781
+"labels.bin",250,0.75,1.462921319,0,1,"/path/to/endor/work/DEEP50M/run-jK06fX/ANNiE/k250/target0.75/shared-14796069302338526700/labels.bin",61154.32031
+"turning_point.txt",250,0.75,0.476195083,0,1,"/path/to/endor/work/DEEP50M/run-jK06fX/ANNiE/k250/target0.75/shared-11462935998576719830/turning_point.txt",61182.5625
+"features.bin",250,0.75,0.452318654,1,1,"/path/to/endor/work/DEEP50M/run-jK06fX/ANNiE/k250/features/1-1/shared-12500609653649563718/features.bin",61131.78516
+"simple.txt",250,0.75,92.80895353,0,1,"/path/to/endor/work/DEEP50M/run-jK06fX/ANNiE/k250/target0.75/simple.txt",61592.88281

@@ -1,0 +1,6 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"partition_inputs",100,0.9,48.48522811,1,1,"/path/to/endor/work/T2I10M/run-QcmN1g/LIRA/common/shared-17421675717845356868/partition_inputs",1905.097656
+"model",100,0.9,186.0283164,0,1,"/path/to/endor/work/T2I10M/run-QcmN1g/LIRA/k100/training/model",39711.55469
+"index_load_validate",100,0.9,38.67163492,0,1,"/path/to/endor/work/T2I10M/run-QcmN1g/LIRA/k100/training/model",12609.96484
+"tuning.csv",100,0.9,292.6482549,0,1,"/path/to/endor/work/T2I10M/run-QcmN1g/LIRA/k100/tuning/tuning.csv",13139.05469
+"tuned_targets.csv",100,0.9,0.002098617,0,1,"/path/to/endor/work/T2I10M/run-QcmN1g/LIRA/k100/tuning/tuned_targets.csv",12692.00391

@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.85,109.3208466,1,1,"/path/to/endor/index/faiss-ivf/T2I10M/nlist2048_ip.index",19819.48828
+"index_load_validate",250,0.85,7.324625466,0,1,"/path/to/endor/index/faiss-ivf/T2I10M/nlist2048_ip.index",7814.285156
+"partition_conversion",250,0.85,5.676605367,0,1,"/path/to/endor/index/faiss-ivf/T2I10M/nlist2048_ip.index",16200.73438

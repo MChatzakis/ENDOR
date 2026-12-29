@@ -1,0 +1,12 @@
+{
+  "directory": "src/methods/DARTH",
+  "repository": "git@github.com:MChatzakis/DARTH-priv.git",
+  "branch": "journal-revision",
+  "commit": "506dadbe14d816a67b51a4b2ec7e30437ca5e244",
+  "faiss_base": {
+    "repository": "https://github.com/facebookresearch/faiss",
+    "commit": "64c43d731ee2683d310ec8f6f36c404d62de3b84"
+  },
+  "git_metadata_removed": true,
+  "cleaned": "Only DARTH and DARTH+ (HNSW and IVF, DARTH+ also with lower bounds) are kept; README.md lists what was removed."
+}

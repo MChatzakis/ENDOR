@@ -1,0 +1,8 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.9,5325.051892,1,1,"/path/to/endor/index/hnswlib-hnsw/MSMARCO8M/M64_efC500_ip.index",76512.89844
+"index_load_validate",250,0.9,19.86018872,0,1,"/path/to/endor/index/hnswlib-hnsw/MSMARCO8M/M64_efC500_ip.index",39800.75391
+"coefficients.bin",250,0.9,28.43228487,0,1,"/path/to/endor/work/MSMARCO8M/run-5GhBFe/ANNiE/coefficients/shared-1443305100253302316/coefficients.bin",44947.62109
+"labels.bin",250,0.9,26.80655673,0,1,"/path/to/endor/work/MSMARCO8M/run-5GhBFe/ANNiE/k250/target0.9/shared-9626439301680358846/labels.bin",42820.26953
+"turning_point.txt",250,0.9,22.00124207,0,1,"/path/to/endor/work/MSMARCO8M/run-5GhBFe/ANNiE/k250/target0.9/shared-5743284265150421112/turning_point.txt",42792.12109
+"features.bin",250,0.9,3.631021567,0,1,"/path/to/endor/work/MSMARCO8M/run-5GhBFe/ANNiE/k250/features/4-1/shared-3802386338182132112/features.bin",42711.60156
+"simple.txt",250,0.9,149.5320532,0,1,"/path/to/endor/work/MSMARCO8M/run-5GhBFe/ANNiE/k250/target0.9/simple.txt",45526.41797

@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.95,357.9639448,1,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",46449.70703
+"index_load_validate",10,0.95,23.85417888,0,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",18746.55469
+"recall_effort.txt",10,0.95,345.6802658,0,1,"/path/to/endor/work/DEEP50M/run-n6Ogt1/REM-IVF/k10/recall_effort.txt",18751.68359

@@ -1,0 +1,14 @@
+{
+  "directory": "src/methods/PiP",
+  "repository": "https://github.com/chaozhang-cs/hnsw-ada-ef",
+  "branch": "main",
+  "commit": "ed463f9993868f7ecc7c103920644e7f94abb377",
+  "kept": {
+    "hnswlib/hnswalg.h": "searchKnnWithPatienceInProximity and searchBaseLayerSTWithPatienceInProximity (upstream lines 1858-2106)",
+    "LICENSE": "hnswlib's Apache 2.0 license"
+  },
+  "based_on": {
+    "hnswlib": "v0.8.0; every other header is stock v0.8.0"
+  },
+  "git_metadata_removed": true
+}

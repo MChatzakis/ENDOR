@@ -1,0 +1,22 @@
+{
+  "directory": "src/methods/LAET",
+  "repository": "https://github.com/efficient/faiss-learned-termination",
+  "branch": "master",
+  "commit": "ec2e252e1a316f5a3cb2e108082507ccbfa29ed1",
+  "based_on": {
+    "faiss": "v1.5.2",
+    "LightGBM": "v2.3.1"
+  },
+  "vendored": false,
+  "ported": {
+    "endor_laet_common.hpp": [
+      "IndexIVF.cpp",
+      "HNSW.cpp"
+    ],
+    "endor_laet_train.hpp": [
+      "benchs/learned_termination/train_gbdt.py"
+    ]
+  },
+  "last_vendored_in": "5ac35656: src/methods/LAET/faiss-learned-termination/",
+  "license": "LICENSE, copied from the repository (MIT, Facebook)"
+}

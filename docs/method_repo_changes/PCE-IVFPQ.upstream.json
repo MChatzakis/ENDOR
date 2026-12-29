@@ -1,0 +1,35 @@
+{
+  "directory": "src/methods/PCE-IVFPQ",
+  "source": "HD-Learned_Index_part1of2, an archive from the authors; its second part was never provided",
+  "paper": "Bolong Zheng et al., Learned Probing Cardinality Estimation for High-Dimensional Approximate NN Search, ICDE 2023 (docs/paper-pdfs/PCE-IVFPQ.pdf)",
+  "vendored": "nothing since 2026-11-16; until then OurModel/, unchanged: the PCE-Net model, trainer, data preparation and training script (nprobe_estimator/), the authors' Python IVF-Flat and IVFPQ searches (IndexIVF.py, IndexIVFPQ.py), utils.py and eval.py, at commit 34166b39",
+  "ported": {
+    "endor_pce_train.hpp": [
+      "OurModel/nprobe_estimator/model/Nprobe_Estimator.py",
+      "OurModel/nprobe_estimator/trainer.py",
+      "OurModel/nprobe_estimator/data_loader.py",
+      "OurModel/nprobe_estimator/run.py",
+      "OurModel/utils.py"
+    ],
+    "endor_pce.hpp": [
+      "OurModel/IndexIVF.py",
+      "OurModel/IndexIVFPQ.py",
+      "OurModel/nprobe_estimator/dataPreprocess.py"
+    ]
+  },
+  "history": "commit e9aba407 holds the archive's PCE code before the SIFT1M experiment was removed, under HD-Learned_Index_part1of2/; the parts removed before it were not committed",
+  "removed_from_archive": [
+    "HD-Learned_Index/: a different method (reference objects, Hilbert sort, CARMI, stx-btree)",
+    "Code/OurModel/train_gbdt.py and regressor_test.py: the LightGBM competitor",
+    "Code/OurModel/trained_model/ (a SIFT10K LightGBM model) and log/",
+    "Code/OurModel/data/: SIFT10K data, centroids and scaler, and their test scripts",
+    "Code/OurModel/experiment/test_ivf_sift10k.py and nprobe_estimator/dataset/sift10k_ivf_expe.txt",
+    "Code/OurModel/experiment/test_ivf_sift1m.py, nprobe_estimator/dataset/sift_data_info.json and nprobe_estimator/expe/best_model_sift1m_kmeans.pth: the SIFT1M experiment, its normalization and model (kept at commit e9aba407)",
+    "__pycache__/ and .DS_Store files"
+  ],
+  "missing_from_archive": [
+    "HBK-means, the paper's balanced clustering",
+    "the generator of PCE-Net's training data (labels and distance features)",
+    "utils.get_norm and utils.get_square, which IndexIVFPQ.py imports"
+  ]
+}

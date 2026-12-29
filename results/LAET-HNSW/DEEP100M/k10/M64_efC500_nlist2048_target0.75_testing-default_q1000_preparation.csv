@@ -1,0 +1,15 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.75,15919.46384,1,1,"/path/to/endor/index/faiss-hnsw/DEEP100M/M64_efC500_l2.index",124975.4453
+"index_load_validate",10,0.75,62.01221021,0,1,"/path/to/endor/index/faiss-hnsw/DEEP100M/M64_efC500_l2.index",86988.38672
+"features.bin",10,0.75,23.68204346,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after50/features.bin",135935.7539
+"model.txt",10,0.75,0.749657445,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after50/model.txt",136229.4297
+"features.bin",10,0.75,5.48189764,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after100/features.bin",136036.3672
+"model.txt",10,0.75,0.767489526,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after100/model.txt",136256.9648
+"features.bin",10,0.75,5.162856541,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after250/features.bin",136058.5156
+"model.txt",10,0.75,0.755259598,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after250/model.txt",136261.0781
+"features.bin",10,0.75,6.070726103,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after500/features.bin",136071.207
+"model.txt",10,0.75,0.67607124,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after500/model.txt",136265.6211
+"features.bin",10,0.75,6.209579307,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after1000/features.bin",136069.668
+"model.txt",10,0.75,0.683192371,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/training/after1000/model.txt",136267.1094
+"tuning.csv",10,0.75,14.51532423,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/tuning/tuning.csv",135968.9688
+"tuned_targets.csv",10,0.75,0.000850625,0,1,"/path/to/endor/work/DEEP100M/run-lkh8MP/LAET-HNSW/k10/tuning/tuned_targets.csv",135951.082

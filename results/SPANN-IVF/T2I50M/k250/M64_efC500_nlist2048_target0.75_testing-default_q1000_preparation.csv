@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.75,322.4283233,1,1,"/path/to/endor/index/faiss-ivf/T2I50M/nlist2048_ip.index",95593.64062
+"index_load_validate",250,0.75,44.43936406,0,1,"/path/to/endor/index/faiss-ivf/T2I50M/nlist2048_ip.index",38550.44922
+"tuning.csv",250,0.75,4357.920063,0,1,"/path/to/endor/work/T2I50M/run-38upTu/SPANN-IVF/k250/tuning.csv",38521.05859
+"tuned_targets.csv",250,0.75,0.001995455,0,1,"/path/to/endor/work/T2I50M/run-38upTu/SPANN-IVF/k250/tuned_targets.csv",38521.05859

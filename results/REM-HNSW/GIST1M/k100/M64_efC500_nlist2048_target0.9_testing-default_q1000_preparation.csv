@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",100,0.9,981.8463899,1,1,"/path/to/endor/index/faiss-hnsw/GIST1M/M64_efC500_l2.index",7995.519531
+"index_load_validate",100,0.9,2.033640938,0,1,"/path/to/endor/index/faiss-hnsw/GIST1M/M64_efC500_l2.index",4172.890625
+"recall_effort.txt",100,0.9,25.19886286,0,1,"/path/to/endor/work/GIST1M/run-G67jZ6/REM-HNSW/k100/recall_effort.txt",4316.289062

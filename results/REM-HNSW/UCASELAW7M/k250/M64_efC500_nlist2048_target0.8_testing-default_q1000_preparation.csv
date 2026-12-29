@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.8,10261.53935,1,1,"/path/to/endor/index/faiss-hnsw/UCASELAW7M/M64_efC500_l2.index",92500.89453
+"index_load_validate",250,0.8,31.5827846,0,1,"/path/to/endor/index/faiss-hnsw/UCASELAW7M/M64_efC500_l2.index",47183.89062
+"recall_effort.txt",250,0.8,31.80323452,0,1,"/path/to/endor/work/UCASELAW7M/run-ZssSWF/REM-HNSW/k250/recall_effort.txt",48104.35156

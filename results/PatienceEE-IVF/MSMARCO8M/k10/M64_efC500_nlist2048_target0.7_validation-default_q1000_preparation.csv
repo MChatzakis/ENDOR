@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.7,250.4388724,1,1,"/path/to/endor/index/faiss-ivf/MSMARCO8M/nlist2048_ip.index",86179.34375
+"index_load_validate",10,0.7,25.59566532,0,1,"/path/to/endor/index/faiss-ivf/MSMARCO8M/nlist2048_ip.index",34630.73047
+"tuning.csv",10,0.7,18890.18892,0,1,"/path/to/endor/work/MSMARCO8M/run-SdpU7E/PatienceEE-IVF/k10/tuning.csv",34649.58594
+"tuned_targets.csv",10,0.7,0.001424934,0,1,"/path/to/endor/work/MSMARCO8M/run-SdpU7E/PatienceEE-IVF/k10/tuned_targets.csv",34645.57422

@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.95,357.9639448,1,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",46449.70703
+"index_load_validate",250,0.95,31.45973335,0,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",18769.81641
+"partition_conversion",250,0.95,34.72652887,0,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",41480.0625

@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.9,15919.46384,1,1,"/path/to/endor/index/faiss-hnsw/DEEP100M/M64_efC500_l2.index",124975.4453
+"index_load_validate",10,0.9,47.46431901,0,1,"/path/to/endor/index/faiss-hnsw/DEEP100M/M64_efC500_l2.index",87022.44531
+"recall_effort.txt",10,0.9,8.608276221,0,1,"/path/to/endor/work/DEEP100M/run-J2i0Mr/REM-HNSW/k10/recall_effort.txt",88077.75391

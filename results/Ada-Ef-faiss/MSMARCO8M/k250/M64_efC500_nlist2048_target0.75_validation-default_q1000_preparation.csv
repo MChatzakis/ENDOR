@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.75,4802.886882,1,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",75827.12109
+"index_load_validate",250,0.75,23.18529397,0,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",38998.07812
+"distribution.bin",250,0.75,13.21979506,0,1,"/path/to/endor/work/MSMARCO8M/run-z3Xbmp/Ada-Ef-faiss/distribution/distribution.bin",74078.46875
+"ef_table.bin",250,0.75,0.33727476,0,1,"/path/to/endor/work/MSMARCO8M/run-z3Xbmp/Ada-Ef-faiss/k250/target0.75/ef_table.bin",40048.99609

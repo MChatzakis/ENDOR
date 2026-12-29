@@ -1,0 +1,15 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.85,4802.886882,1,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",75827.12109
+"index_load_validate",10,0.85,27.44190143,0,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",38998.20312
+"features.bin",10,0.85,21.4595464,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after50/features.bin",43728.63281
+"model.txt",10,0.85,5.620028718,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after50/model.txt",45796.28125
+"features.bin",10,0.85,12.3325988,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after100/features.bin",43734.73047
+"model.txt",10,0.85,4.92647404,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after100/model.txt",45812.78906
+"features.bin",10,0.85,11.8715864,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after250/features.bin",43773.1875
+"model.txt",10,0.85,5.472270635,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after250/model.txt",45818.98047
+"features.bin",10,0.85,13.59018728,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after500/features.bin",43793.41406
+"model.txt",10,0.85,5.474551937,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after500/model.txt",45847.64453
+"features.bin",10,0.85,14.89426634,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after1000/features.bin",43814.72266
+"model.txt",10,0.85,4.700392893,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/training/after1000/model.txt",45854.98438
+"tuning.csv",10,0.85,37.8697589,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/tuning/tuning.csv",43468.79688
+"tuned_targets.csv",10,0.85,0.000648659,0,1,"/path/to/endor/work/MSMARCO8M/run-B2e8T2/LAET-HNSW/k10/tuning/tuned_targets.csv",43439.81641

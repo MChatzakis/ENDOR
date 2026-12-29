@@ -1,0 +1,17 @@
+# Keep large local measurements and build artifacts out of the image and build context.
+.git/
+.agents/
+.aws/
+.claude/
+.codex/
+.cursor/
+.vscode/
+build/
+index/
+work/
+results/
+data/*
+!data/quick-test/
+!data/quick-test/**
+**/__pycache__/
+**/*.pyc

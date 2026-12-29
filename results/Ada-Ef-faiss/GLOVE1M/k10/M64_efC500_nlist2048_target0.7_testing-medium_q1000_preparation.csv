@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.7,237.5791294,1,1,"/path/to/endor/index/faiss-hnsw/GLOVE1M/M64_efC500_ip.index",1798.777344
+"index_load_validate",10,0.7,0.45872912,0,1,"/path/to/endor/index/faiss-hnsw/GLOVE1M/M64_efC500_ip.index",1056.074219
+"distribution.bin",10,0.7,0.046550073,0,1,"/path/to/endor/work/GLOVE1M/run-FeR7KN/Ada-Ef-faiss/distribution/distribution.bin",1524.054688
+"ef_table.bin",10,0.7,0.073832424,0,1,"/path/to/endor/work/GLOVE1M/run-FeR7KN/Ada-Ef-faiss/k10/target0.7/ef_table.bin",1196.007812

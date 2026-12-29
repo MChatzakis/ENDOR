@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",100,0.8,321.2369766,1,1,"/path/to/endor/index/faiss-ivf/UCASELAW7M/nlist2048_l2.index",107022.8672
+"index_load_validate",100,0.8,23.69418059,0,1,"/path/to/endor/index/faiss-ivf/UCASELAW7M/nlist2048_l2.index",43523.12109
+"tuning.csv",100,0.8,15696.61955,0,1,"/path/to/endor/work/UCASELAW7M/run-3SNLid/PatienceEE-IVF/k100/tuning.csv",43516.04297
+"tuned_targets.csv",100,0.8,0.002154547,0,1,"/path/to/endor/work/UCASELAW7M/run-3SNLid/PatienceEE-IVF/k100/tuned_targets.csv",43516.04297

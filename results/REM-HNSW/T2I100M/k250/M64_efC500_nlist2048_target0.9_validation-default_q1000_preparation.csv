@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.9,22435.07467,1,1,"/path/to/endor/index/faiss-hnsw/T2I100M/M64_efC500_ip.index",204108.0625
+"index_load_validate",250,0.9,82.64179056,0,1,"/path/to/endor/index/faiss-hnsw/T2I100M/M64_efC500_ip.index",126660.5312
+"recall_effort.txt",250,0.9,41.83738141,0,1,"/path/to/endor/work/T2I100M/run-qFUwpZ/REM-HNSW/k250/recall_effort.txt",127574.6562

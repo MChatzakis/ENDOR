@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",100,0.99,250.4388724,1,1,"/path/to/endor/index/faiss-ivf/MSMARCO8M/nlist2048_ip.index",86179.34375
+"index_load_validate",100,0.99,23.14143421,0,1,"/path/to/endor/index/faiss-ivf/MSMARCO8M/nlist2048_ip.index",34663.12891
+"recall_effort.txt",100,0.99,1849.529118,0,1,"/path/to/endor/work/MSMARCO8M/run-sVR1DX/REM-IVF/k100/recall_effort.txt",34680.75391

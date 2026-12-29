@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.85,4802.886882,1,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",75827.12109
+"index_load_validate",10,0.85,26.52121948,0,1,"/path/to/endor/index/faiss-hnsw/MSMARCO8M/M64_efC500_ip.index",38999.01562
+"recall_effort.txt",10,0.85,18.27559238,0,1,"/path/to/endor/work/MSMARCO8M/run-9pvVjI/REM-HNSW/k10/recall_effort.txt",40046.91016

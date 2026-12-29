@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",100,0.7,10261.53935,1,1,"/path/to/endor/index/faiss-hnsw/UCASELAW7M/M64_efC500_l2.index",92500.89453
+"index_load_validate",100,0.7,31.38882592,0,1,"/path/to/endor/index/faiss-hnsw/UCASELAW7M/M64_efC500_l2.index",47182.86719
+"tuning.csv",100,0.7,207.3165719,0,1,"/path/to/endor/work/UCASELAW7M/run-MvAyRr/PiP-faiss/k100/tuning.csv",48103.80078
+"tuned_targets.csv",100,0.7,0.000564757,0,1,"/path/to/endor/work/UCASELAW7M/run-MvAyRr/PiP-faiss/k100/tuned_targets.csv",48103.80078

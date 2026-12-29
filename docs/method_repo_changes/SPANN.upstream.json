@@ -1,0 +1,12 @@
+{
+  "directory": "src/methods/SPANN",
+  "repository": "https://github.com/microsoft/SPTAG",
+  "commit": "cafdd0abf261a8b26fbbb5ece132a46c823572f5",
+  "vendored": false,
+  "ported": {
+    "endor_spann_ivf.hpp": [
+      "AnnService/src/Core/SPANN/SPANNIndex.cpp"
+    ]
+  },
+  "last_vendored_in": "2b7bf751: src/methods/SPANN/ (SPTAG at the commit above, trimmed, with in-memory postings)"
+}

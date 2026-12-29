@@ -1,0 +1,6 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.9,357.9639448,1,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",46449.70703
+"index_load_validate",10,0.9,26.74860958,0,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",18713.02734
+"learning_trace.csv",10,0.9,23.8917737,0,1,"/path/to/endor/work/DEEP50M/run-jC1bH9/DARTH+-IVF/k10/shared-4669507538385881348/learning_trace.csv",19818.90234
+"regression_model.txt",10,0.9,93.17629534,0,1,"/path/to/endor/work/DEEP50M/run-jC1bH9/DARTH+-IVF/k10/shared-11114793949382846727/regression_model.txt",24735.85547
+"prediction_intervals.csv",10,0.9,2.349615872,0,1,"/path/to/endor/work/DEEP50M/run-jC1bH9/DARTH+-IVF/k10/shared-7070784929284815488/prediction_intervals.csv",22258.92578

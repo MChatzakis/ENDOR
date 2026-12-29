@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.9,250.4388724,1,1,"/path/to/endor/index/faiss-ivf/MSMARCO8M/nlist2048_ip.index",86179.34375
+"index_load_validate",250,0.9,20.79171308,0,1,"/path/to/endor/index/faiss-ivf/MSMARCO8M/nlist2048_ip.index",34691.39062
+"partition_conversion",250,0.9,25.31739652,0,1,"/path/to/endor/index/faiss-ivf/MSMARCO8M/nlist2048_ip.index",69823.98047

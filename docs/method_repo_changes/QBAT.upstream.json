@@ -1,0 +1,17 @@
+{
+  "directory": "src/methods/QBAT",
+  "source": "none: the authors did not publish their code; QBAT-IVF is implemented from the paper",
+  "paper": "Jonghyun Bae, Tae Jun Ham, Alan Li, Supawit Chockchowwat and Yannis Papakonstantinou, QBAT: Model-based Query Budget Autotuner for Clustering-based Approximate Nearest Neighbor Search, PVLDB 19(11): 3091-3104, 2026 (docs/paper-pdfs/QBAT.pdf)",
+  "implemented": {
+    "endor_qbat.hpp": [
+      "Section 4.1: consistency-mode training budgets",
+      "Section 4.2: the two features and the N, p20 and p80 ranks",
+      "Section 4.3: QBAT (ML), LightGBM quantile regression at alpha 0.5"
+    ]
+  },
+  "not_implemented": [
+    "Section 4.1: performance mode (Algorithm 1's dynamic program)",
+    "Section 4.4: QBAT (HR), the AlphaEvolve-derived formula",
+    "the ScaNN and Faiss IVF-PQ indexes of the evaluation (Endor searches the shared IVF-Flat)"
+  ]
+}

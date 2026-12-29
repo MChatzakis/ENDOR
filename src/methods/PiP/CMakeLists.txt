@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.24)
+project(endor_pip LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+include(../../endor/endor_build.cmake)
+find_package(OpenMP REQUIRED)
+endor_executable(endor_pip_runner endor_pip_runner.cpp)
+target_include_directories(endor_pip_runner PRIVATE .)
+target_link_libraries(endor_pip_runner PRIVATE OpenMP::OpenMP_CXX)

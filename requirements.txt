@@ -1,0 +1,23 @@
+# The Python packages of the data scripts (scripts/), the tests (scripts/tests/) and the analysis notebooks
+# (analysis/), at the versions of the benchmark's first server, for Python 3.12. The runners need no
+# Python. experiments/install_dependencies.sh installs them; by hand, from the repository root:
+#   python -m pip install -r requirements.txt
+#   python -m pip install --no-deps "hephaestus @ git+https://github.com/Cecca/hephaestus@e860de8b8ab7ad25b0d2862d1282a2b2d1ebd62d"
+# hephaestus (query_generator.py) is installed apart, without its declared dependencies: they
+# include faiss-cpu 1.11 or later, whose ground truth differs from 1.9.0's on near-ties. The
+# packages it needs are below, so pip check's two warnings about it are expected.
+numpy==2.2.6
+faiss-cpu==1.9.0.post1      # dataset_organizer.py's ground truth, query_generator.py
+pyarrow==23.0.1             # MSMARCO8M's parquet files
+huggingface_hub==2.4.0      # MSMARCO8M's download
+tqdm==4.67.3
+jax==0.10.2                 # query_generator.py and hephaestus
+jaxlib==0.10.2
+optax==0.2.8                # hephaestus
+icecream==2.2.0             # hephaestus
+joblib==1.5.3               # hephaestus
+matplotlib==3.9.2           # analysis notebooks
+pandas==2.2.3               # analysis notebooks
+ipykernel==7.2.0            # to run the notebooks in an editor
+notebook==7.5.8             # to run them in a browser: jupyter notebook analysis/
+cmake==3.31.6               # the builds need CMake 3.24 or later

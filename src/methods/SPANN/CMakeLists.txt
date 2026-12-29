@@ -1,0 +1,10 @@
+﻿cmake_minimum_required(VERSION 3.24)
+project(endor_spann_ivf LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(ENDOR_ADDITIONAL_SOURCE_ROOTS "${CMAKE_CURRENT_SOURCE_DIR}/../../commons/faiss")
+include(../../endor/endor_build.cmake)
+# The shared Faiss build of src/commons/faiss, installed by experiments/build_endor.sh.
+find_package(OpenMP REQUIRED)
+find_package(faiss CONFIG REQUIRED)
+endor_executable(endor_spann_ivf_runner endor_spann_ivf_runner.cpp)
+target_link_libraries(endor_spann_ivf_runner PRIVATE faiss OpenMP::OpenMP_CXX)

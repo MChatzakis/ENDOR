@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.8,1276.107233,1,1,"/path/to/endor/index/hnswlib-hnsw/DEEP10M/M64_efC500_l2.index",15682.88281
+"index_load_validate",250,0.8,14.68090517,0,1,"/path/to/endor/index/hnswlib-hnsw/DEEP10M/M64_efC500_l2.index",9601.726562
+"tuning.csv",250,0.8,105.0491786,0,1,"/path/to/endor/work/DEEP10M/run-FN7ULF/PiP/k250/tuning.csv",12042.06641
+"tuned_targets.csv",250,0.8,0.000691284,0,1,"/path/to/endor/work/DEEP10M/run-FN7ULF/PiP/k250/tuned_targets.csv",12042.06641

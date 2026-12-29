@@ -1,0 +1,13 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",10,0.75,150.4668618,1,1,"/path/to/endor/index/faiss-ivf/GIST1M/nlist2048_l2.index",9404.449219
+"index_load_validate",10,0.75,2.364781797,0,1,"/path/to/endor/index/faiss-ivf/GIST1M/nlist2048_l2.index",3723.128906
+"features.bin",10,0.75,8.116523307,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after1/features.bin",4118.425781
+"model.txt",10,0.75,4.790985187,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after1/model.txt",6063.625
+"features.bin",10,0.75,12.48875729,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after2/features.bin",4148.195312
+"model.txt",10,0.75,4.759041615,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after2/model.txt",6081.589844
+"features.bin",10,0.75,26.78077334,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after4/features.bin",4135
+"model.txt",10,0.75,4.862082061,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after4/model.txt",6113.695312
+"features.bin",10,0.75,41.08831905,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after8/features.bin",4134.683594
+"model.txt",10,0.75,4.686709673,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/training/after8/model.txt",6137.382812
+"tuning.csv",10,0.75,380.2401418,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/tuning/tuning.csv",3823.167969
+"tuned_targets.csv",10,0.75,0.001175712,0,1,"/path/to/endor/work/GIST1M/run-sD5im3/LAET-IVF/k10/tuning/tuned_targets.csv",3776.027344

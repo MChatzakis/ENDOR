@@ -1,0 +1,8 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.99,15919.46384,1,1,"/path/to/endor/index/faiss-hnsw/DEEP100M/M64_efC500_l2.index",124975.4453
+"index_load_validate",250,0.99,63.40757385,0,1,"/path/to/endor/index/faiss-hnsw/DEEP100M/M64_efC500_l2.index",86989.06641
+"coefficients.bin",250,0.99,755.4204029,1,1,"/path/to/endor/work/DEEP100M/run-W3x0Q0/ANNiE-faiss/coefficients/shared-17210946303968355671/coefficients.bin",162055.6211
+"labels.bin",250,0.99,26.4840176,1,1,"/path/to/endor/work/DEEP100M/run-W3x0Q0/ANNiE-faiss/k250/target0.99/shared-433477383005716766/labels.bin",88838.02344
+"turning_point.txt",250,0.99,56.7560602,1,1,"/path/to/endor/work/DEEP100M/run-W3x0Q0/ANNiE-faiss/k250/target0.99/shared-813793825872438424/turning_point.txt",87900.51953
+"features.bin",250,0.99,3.806089492,1,1,"/path/to/endor/work/DEEP100M/run-W3x0Q0/ANNiE-faiss/k250/features/19-13/shared-12067642121242945778/features.bin",87864.44531
+"quantile0.9.txt",250,0.99,8.535987712,0,1,"/path/to/endor/work/DEEP100M/run-My4nff/ANNiE-faiss/k250/target0.99/quantile0.9.txt",88020.53516

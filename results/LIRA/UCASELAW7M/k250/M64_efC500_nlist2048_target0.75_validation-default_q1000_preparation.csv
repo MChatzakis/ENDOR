@@ -1,0 +1,6 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"partition_inputs",250,0.75,81.31599525,1,1,"/path/to/endor/work/UCASELAW7M/run-puz2vq/LIRA/common/shared-475372720736947605/partition_inputs",8014.429688
+"model",250,0.75,309.7502786,0,1,"/path/to/endor/work/UCASELAW7M/run-puz2vq/LIRA/k250/training/model",44271.70312
+"index_load_validate",250,0.75,185.8937768,0,1,"/path/to/endor/work/UCASELAW7M/run-puz2vq/LIRA/k250/training/model",84414.875
+"tuning.csv",250,0.75,1793.924657,0,1,"/path/to/endor/work/UCASELAW7M/run-puz2vq/LIRA/k250/tuning/tuning.csv",84893.53125
+"tuned_targets.csv",250,0.75,0.001624107,0,1,"/path/to/endor/work/UCASELAW7M/run-puz2vq/LIRA/k250/tuning/tuned_targets.csv",84379.29297

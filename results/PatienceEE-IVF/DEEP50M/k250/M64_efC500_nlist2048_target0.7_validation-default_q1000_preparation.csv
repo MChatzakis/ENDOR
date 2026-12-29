@@ -1,0 +1,5 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.7,357.9639448,1,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",46449.70703
+"index_load_validate",250,0.7,26.35007614,0,1,"/path/to/endor/index/faiss-ivf/DEEP50M/nlist2048_l2.index",18714.07422
+"tuning.csv",250,0.7,11486.10743,0,1,"/path/to/endor/work/DEEP50M/run-HU52zQ/PatienceEE-IVF/k250/tuning.csv",18679.71484
+"tuned_targets.csv",250,0.7,0.001690435,0,1,"/path/to/endor/work/DEEP50M/run-HU52zQ/PatienceEE-IVF/k250/tuned_targets.csv",18679.71484

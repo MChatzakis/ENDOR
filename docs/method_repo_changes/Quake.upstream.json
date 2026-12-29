@@ -1,0 +1,20 @@
+{
+  "directory": "src/methods/Quake",
+  "repository": "https://github.com/marius-team/quake",
+  "commit": "0651c88c5c71343191ef06ee4ed292cb4a01e1aa",
+  "dependencies": {
+    "faiss": {
+      "commit": "943d08bdad7946b22f56d040756669ee444dd681",
+      "url": "https://github.com/facebookresearch/faiss.git"
+    },
+    "concurrentqueue": {
+      "commit": "6dd38b8a1dbaa7863aa907045f32308a56a6ff5d",
+      "url": "https://github.com/cameron314/concurrentqueue.git"
+    },
+    "pybind11": {
+      "commit": "ee2b5226295d67b690faddd446a329bb2840a1a8",
+      "url": "https://github.com/pybind/pybind11.git"
+    }
+  },
+  "git_metadata_removed": true
+}

@@ -1,0 +1,4 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"index_build",250,0.7,92.58331649,1,1,"/path/to/endor/index/faiss-ivf/GLOVE1M/nlist2048_ip.index",1072.164062
+"index_load_validate",250,0.7,0.936580423,0,1,"/path/to/endor/index/faiss-ivf/GLOVE1M/nlist2048_ip.index",530
+"partition_conversion",250,0.7,0.489902334,0,1,"/path/to/endor/index/faiss-ivf/GLOVE1M/nlist2048_ip.index",1066.589844

@@ -1,0 +1,16 @@
+{
+  "directory": "src/methods/Auncel",
+  "repository": "https://github.com/pkusys/Auncel",
+  "commit": "d0afbdff81bf9b752a180d0cccae542584af9dca",
+  "based_on": {
+    "faiss": "v1.5.2"
+  },
+  "vendored": false,
+  "ported": {
+    "endor_auncel_model.hpp": [
+      "Auncel/IVF_pro.cpp",
+      "Auncel/IndexIVF.cpp"
+    ]
+  },
+  "last_vendored_in": "5ac35656: src/methods/Auncel/Auncel/ (Auncel) and src/methods/Auncel/faiss/ (the paper's Faiss baseline)"
+}

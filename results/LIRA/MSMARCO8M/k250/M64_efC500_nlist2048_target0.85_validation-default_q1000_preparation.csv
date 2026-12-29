@@ -1,0 +1,6 @@
+step,k,target,seconds,reused,shared,artifact,memusage
+"partition_inputs",250,0.85,120.9670093,1,1,"/path/to/endor/work/MSMARCO8M/run-74MyMw/LIRA/common/shared-17299845376515910146/partition_inputs",5729.511719
+"model",250,0.85,667.8497733,0,1,"/path/to/endor/work/MSMARCO8M/run-74MyMw/LIRA/k250/training/model",50398.91406
+"index_load_validate",250,0.85,133.2557228,0,1,"/path/to/endor/work/MSMARCO8M/run-74MyMw/LIRA/k250/training/model",58607.42578
+"tuning.csv",250,0.85,2494.82606,0,1,"/path/to/endor/work/MSMARCO8M/run-74MyMw/LIRA/k250/tuning/tuning.csv",59258.14844
+"tuned_targets.csv",250,0.85,0.010546565,0,1,"/path/to/endor/work/MSMARCO8M/run-74MyMw/LIRA/k250/tuning/tuned_targets.csv",58743.19531

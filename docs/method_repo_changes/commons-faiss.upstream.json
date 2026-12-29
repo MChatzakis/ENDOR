@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/facebookresearch/faiss",
+  "branch": "main",
+  "commit": "d4a6548c9a354bee366c14f39409d399f75c497f",
+  "describe": "v1.15.1-87-gd4a6548c9",
+  "directory": "src/commons/faiss",
+  "git_metadata_removed": true,
+  "users": ["REM", "LAET", "Auncel", "LIRA"]
+}
