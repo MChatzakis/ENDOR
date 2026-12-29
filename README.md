@@ -258,7 +258,7 @@ build/ index/ work/ results/   generated files, ignored by git
 
 More details about the internal layout are provided in `docs/DESIGN.md`, while we log changes and updates performed in each method to include it in ENDOR in `docs/method_repo_changes/`. The benchmark runner is in `src/endor/`, and each method has its own runner in `src/methods/<Method>/`.
 
-| Method | One-line description | Upstream |
+| Method | One-line description | Pointers |
 |---|---|---|
 | Quake | Estimates recall from the query ball and stops adaptive IVF scanning at the target. | [repo](https://github.com/marius-team/quake), [paper](https://arxiv.org/abs/2506.03437) |
 | ConANN | Stops IVF probing when a conformal threshold on the false-negative rate is crossed. | [repo](https://github.com/soniahorchidan/conann), [paper](https://doi.org/10.14778/3772181.3772184) |
